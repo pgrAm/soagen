@@ -224,7 +224,7 @@ namespace soagen::detail
 		SOAGEN_CPP20_CONSTEXPR
 		static void memmove(column_pointers& dest,
 							size_t dest_start,
-							column_pointers& source,
+							const column_pointers& source,
 							size_t source_start,
 							size_t count) //
 			noexcept
